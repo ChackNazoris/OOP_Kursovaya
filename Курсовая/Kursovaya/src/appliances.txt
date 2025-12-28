@@ -1,0 +1,19 @@
+# Формат файла: Тип|Название|Мощность|Параметр1|Параметр2|...
+# Refrigerator|Название|Мощность|Объем|1/0(есть морозилка)
+# Television|Название|Мощность|Размер экрана|Разрешение
+# Kettle|Название|Мощность|Емкость|1/0(автоотключение)
+# VacuumCleaner|Название|Мощность|Тип мешка|Уровень шума
+Kettle|Чайник Philips|2200|1.8|1
+Kettle|Чайник Bosch|2100|1.7|1
+Kettle|Чайник Tefal|2000|1.5|0
+VacuumCleaner|Пылесос Dyson|900|циклонный|75
+VacuumCleaner|Пылесос LG|850|контейнер|78
+VacuumCleaner|Пылесос Samsung|800|мешок|80
+Refrigerator|Холодильник Samsung|250|320|1
+Refrigerator|Холодильник Indesit|200|250|0
+Refrigerator|xiaomi h3 super|200|300|1
+Refrigerator|xiaomi h3 super|200|300|1
+Refrigerator|Холодильник Bosch|180|280|1
+Television|Телевизор Sony|180|65|8K
+Television|Телевизор LG|150|55|4K
+Television|Телевизор Panasonic|120|43|FullHD
